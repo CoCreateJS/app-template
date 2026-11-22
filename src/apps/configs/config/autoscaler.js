@@ -119,10 +119,11 @@ chmod 600 /etc/cocreatews/storage.json
 
 # CoCreate.config.prompt resolves variable-backed configuration such as
 # storage from its global config object. JSON is a supported config format.
-printf '{"storage":' > /root/CoCreate.config.js
-cat /etc/cocreatews/storage.json >> /root/CoCreate.config.js
-printf '}\n' >> /root/CoCreate.config.js
-chmod 600 /root/CoCreate.config.js
+install -d -m 700 /root/.cocreate
+printf '{"storage":' > /root/.cocreate/config.js
+cat /etc/cocreatews/storage.json >> /root/.cocreate/config.js
+printf '}\n' >> /root/.cocreate/config.js
+chmod 600 /root/.cocreate/config.js
 
 cat << 'EOF' > /usr/local/bin/cocreatews-start
 #!/usr/bin/env bash
