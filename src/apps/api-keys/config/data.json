@@ -25,7 +25,7 @@
       "object": {
         "*": {
           "contacts": {
-            "_id.$eq": "$user_id"
+            "_id.$eq": "$userId"
           }
         },
         "read": {
@@ -78,7 +78,7 @@
       "object": {
         "*": {
           "diagnostics": {
-            "user_id.$eq": "$user_id"
+            "userId.$eq": "$userId"
           }
         }
       }

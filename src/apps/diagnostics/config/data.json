@@ -5,7 +5,7 @@
   "object": [
     {
       "_id": "68765ca00d899aa18761050d",
-      "user_id": "68765ca00d899aa18761050d",
+      "userId": "68765ca00d899aa18761050d",
       "patient_id": "68765ca00d899aa18761050d",
       "status": "success",
       "patient": {
@@ -210,7 +210,7 @@
     },
     {
       "_id": "69cd4911cad496654efbba14",
-      "user_id": "5ff747727005da1c272740ac",
+      "userId": "5ff747727005da1c272740ac",
       "patient_id": "DEQV94YQ2EJ258F4",
       "status": "success",
       "patient": {
@@ -1724,7 +1724,7 @@
     },
     {
       "_id": "68765ca00be67f92d8df050c",
-      "user_id": "68765ca00be67f92d8df050c",
+      "userId": "68765ca00be67f92d8df050c",
       "patient_id": "68765ca00be67f92d8df050c",
       "status": "success",
       "patient": {

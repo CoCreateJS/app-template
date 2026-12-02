@@ -58,7 +58,7 @@ const storageActions = {
                     updated: 0,
                     deleted: 0,
                     permissions: 0,
-                    organization_id: 0,
+                    organizationId: 0,
                     pricing: 0
                 },
                 limit: 1
