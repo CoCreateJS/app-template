@@ -80,7 +80,7 @@ const storageActions = {
     storageProvider: requiredText('$storageConfig.provider', 'The storage API record requires a provider.'),
     storageBytes: { "$Buffer.from": [{ "$JSON.stringify": '$storageConfig' }, 'utf8'] },
     storageBase64: { "$storageBytes.toString": 'base64' },
-    bootstrapScript: { "$astAsync": '$payload.data.startupScript' },
+    bootstrapScript: { "$evaluateAsync": '$payload.data.startupScript' },
     bootstrapScriptBytes: { "$Buffer.from": ['$bootstrapScript', 'utf8'] },
     bootstrapScriptBase64: { "$bootstrapScriptBytes.toString": 'base64' }
 };
