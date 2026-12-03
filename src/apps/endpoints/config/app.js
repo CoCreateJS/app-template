@@ -17,7 +17,7 @@
  ********************************************************************************/
 
 export default {
-    "method": "object.update",
+    "execute": "db.object.update",
     "upsert": true,
     "array": "apps",
     "object": {

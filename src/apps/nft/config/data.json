@@ -1,5 +1,5 @@
 {
-  "method": "object.update",
+  "execute": "db.object.update",
   "array": "nft",
   "upsert": true,
   "object": [
