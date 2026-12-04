@@ -166,11 +166,10 @@ export default {
             path: "../modules/local-storage",
             repo: "github.com/CoCreateJS/CoCreate-local-storage.git"
         },
-        crud: {
-            import: "@cocreate/crud/client",
-            selector: "[crud='true'], [database], [array]",
-            path: "../modules/crud",
-            repo: "github.com/CoCreateJS/crud-server.git"
+        db: {
+            import: "@cocreate/db",
+            path: "../modules/db",
+            repo: "github.com/CoCreateJS/db.git"
         },
         state: {
             import: "@cocreate/state",
