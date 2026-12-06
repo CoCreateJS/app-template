@@ -160,12 +160,6 @@ export default {
             path: "../modules/aria",
             repo: "github.com/CoCreateJS/CoCreate-aria.git"
         },
-        localstorage: {
-            import: "@cocreate/local-storage",
-            selector: "[storage*='localstorage'], [localstorage-set], [localstorage-get]",
-            path: "../modules/local-storage",
-            repo: "github.com/CoCreateJS/CoCreate-local-storage.git"
-        },
         db: {
             import: "@cocreate/db",
             path: "../modules/db",
@@ -278,12 +272,6 @@ export default {
             selector: "[resize], [height='auto']",
             path: "../modules/resize",
             repo: "github.com/CoCreateJS/CoCreate-resize.git"
-        },
-        organizations: {
-            import: "@cocreate/organizations",
-            selector: "[actions*='createOrganization'], [actions*='createEnvironments']",
-            path: "../modules/organizations",
-            repo: "github.com/CoCreateJS/CoCreate-organizations.git"
         },
         users: {
             import: "@cocreate/users",
