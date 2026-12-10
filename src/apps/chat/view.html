@@ -28,8 +28,8 @@
 						filter-query="$parent"></div>
 					<li
 						template="chat-message-template"
-						class="chat-list {{ '$userId' === '{{object.created.by}}' ? 'right' : '' }}"
-						id="message-{{object._id}}">
+						class="chat-list $($userId === $object.created.by ? 'right' : '')"
+						id="message-$object._id">
 						<div class="conversation-list">
 							<div class="chat-avatar">
 								<div
@@ -38,12 +38,12 @@
 										class="avatar-title bg-secondary-subtle text-secondary material-shadow">
 										<span
 											array="contacts"
-											object="{{object.created.by}}"
+											object="$object.created.by"
 											key="first_name"
 											class="overflow-hidden max-width:1.3ch letter-spacing:1em height:1rem"></span>
 										<span
 											array="contacts"
-											object="{{object.created.by}}"
+											object="$object.created.by"
 											key="last_name"
 											class="overflow-hidden max-width:1.3ch letter-spacing:1em height:1rem"></span>
 										<img
@@ -51,7 +51,7 @@
 											alt=""
 											class="position-absolute object-fit-cover"
 											array=""
-											object="{{object.created.by}}"
+											object="$object.created.by"
 											key="avatar[0].src"
 											width="100%"
 											height="100%"
@@ -69,11 +69,11 @@
 										<span
 											class="fs-6 text-secondary message-name"
 											array=""
-											object="{{object.created.by}}"
+											object="$object.created.by"
 											key="name">
 										</span>
 										<p class="mb-0 ctext-content">
-											{{object.content}}
+											$object.content
 										</p>
 										<div class="message-info">
 											<!-- <input
@@ -81,7 +81,7 @@
 												value-type="getTime"
 												onload.value="$value"
 												onload-query="$next"
-												value="{{object.created.on}}"
+												value="$object.created.on"
 												hidden /> -->
 											<small
 												class="text-muted message-time"></small>
@@ -96,10 +96,10 @@
 									<div
 										class="dropdown align-self-start message-box-drop">
 										<a
-											id="message-menu-btn-{{object._id}}"
+											id="message-menu-btn-$object._id"
 											class="dropdown-toggle"
 											role="button"
-											aria-controls="message-menu-{{object._id}}"
+											aria-controls="message-menu-$object._id"
 											aria-haspopup="true"
 											aria-expanded="false">
 											<i
@@ -107,9 +107,9 @@
 										</a>
 										<div
 											class="dropdown-menu"
-											id="message-menu-{{object._id}}"
+											id="message-menu-$object._id"
 											aria-hidden="true"
-											aria-labelledby="message-menu-btn-{{object._id}}"
+											aria-labelledby="message-menu-btn-$object._id"
 											aria-close-on="anywhere">
 											<a
 												class="dropdown-item reply-message"
@@ -153,7 +153,7 @@
 												state.delete-query="$document #delete-record"
 												state.actions="delete, action($document [aria-controls='offcanvas-app'][aria-label='Close'])"
 												state.array=""
-												state.object="{{object._id}}">
+												state.object="$object._id">
 												<i
 													src="/assets/svg/remix/delete-bin-5-line.svg"
 													class="me-2 text-muted align-bottom"></i>

@@ -20,7 +20,7 @@ export default {
                 "label": "Name",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"title-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter name\" filter-query=\"$document .list-view\" filter-query-key=\"name\" />",
-                "tableTemplate": "\n\t\t\t\t\t<a role=\"button\" tabindex=\"0\" state-to=\"offcanvas-app-view\" state.src=\"/apps/items/app.html\" aria-controls=\"offcanvas-app\" aria-expanded=\"false\" aria-open>\n              <div state-to=\"offcanvas-app-form\" state.array=\"items\" state.object=\"{{object._id}}\"></div>\n              <span>{{object.name}}</span>\n\t\t\t\t\t</a>\n\t\t\t\t",
+                "tableTemplate": "\n\t\t\t\t\t<a role=\"button\" tabindex=\"0\" state-to=\"offcanvas-app-view\" state.src=\"/apps/items/app.html\" aria-controls=\"offcanvas-app\" aria-expanded=\"false\" aria-open>\n              <div state-to=\"offcanvas-app-form\" state.array=\"items\" state.object=\"$object._id\"></div>\n              <span>$object.name</span>\n\t\t\t\t\t</a>\n\t\t\t\t",
                 "attributes": [
                     {
                         "name": "class",
@@ -52,7 +52,7 @@ export default {
                 "label": "Description",
                 "tagName": "div",
                 "filterTemplate": "<input id=\"description-filter\" class=\"form-control\" type=\"text\" placeholder=\"Search description\" filter-query=\"$document .list-view\" filter-query-key=\"description\" />",
-                "tableTemplate": "{{object.description}}",
+                "tableTemplate": "$object.description",
                 "attributes": [
 {
                         "name": "key",
@@ -68,7 +68,7 @@ export default {
                 "label": "Detail",
                 "tagName": "div",
                 "filterTemplate": "<input id=\"detail-filter\" class=\"form-control\" type=\"text\" placeholder=\"Search detail\" filter-query=\"$document .list-view\" filter-query-key=\"detail\" />",
-                "tableTemplate": "{{object.detail}}",
+                "tableTemplate": "$object.detail",
                 "attributes": [
 {
                         "name": "key",
@@ -83,7 +83,7 @@ export default {
             {
                 "label": "Image",
                 "tagName": "input",
-                "tableTemplate": "<img src=\"{{object.image}}\" alt=\"Catalog Image\" class=\"avatar-xs rounded\" />",
+                "tableTemplate": "<img src=\"$object.image\" alt=\"Catalog Image\" class=\"avatar-xs rounded\" />",
                 "attributes": [
                     {
                         "name": "class",
@@ -114,7 +114,7 @@ export default {
             {
                 "label": "Gallery",
                 "tagName": "div",
-                "tableTemplate": "\n\t\t\t\t\t<span array=\"items\" object=\"{{object._id}}\" key=\"gallery\" render-query=\"[template]\">\n\t\t\t\t\t\t<span template>\n\t\t\t\t\t\t\t<a href=\"{{gallery}}\" target=\"_blank\">Gallery Image</a>\n\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\t\t\t\t",
+                "tableTemplate": "\n\t\t\t\t\t<span array=\"items\" object=\"$object._id\" key=\"gallery\" render-query=\"[template]\">\n\t\t\t\t\t\t<span template>\n\t\t\t\t\t\t\t<a href=\"$gallery\" target=\"_blank\">Gallery Image</a>\n\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\t\t\t\t",
                 "attributes": [
                     {
                         "name": "class",
@@ -138,7 +138,7 @@ export default {
                 "label": "Seller",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"seller_id-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter seller id\" filter-query=\"$document .list-view\" filter-query-key=\"seller_id\" />",
-                "tableTemplate": "{{object.seller_id}}",
+                "tableTemplate": "$object.seller_id",
                 "attributes": [
                     {
                         "name": "class",
@@ -166,7 +166,7 @@ export default {
                 "label": "Manufacturer Name",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"manufacturer_name-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter manufacturer name\" filter-query=\"$document .list-view\" filter-query-key=\"manufacturer.name\" />",
-                "tableTemplate": "{{object.manufacturer.name}}",
+                "tableTemplate": "$object.manufacturer.name",
                 "attributes": [
                     {
                         "name": "class",
@@ -194,7 +194,7 @@ export default {
                 "label": "Manufacturer Brand",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"manufacturer_brand-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter manufacturer brand\" filter-query=\"$document .list-view\" filter-query-key=\"manufacturer.brand\" />",
-                "tableTemplate": "{{object.manufacturer.brand}}",
+                "tableTemplate": "$object.manufacturer.brand",
                 "attributes": [
                     {
                         "name": "class",
@@ -222,7 +222,7 @@ export default {
                 "label": "Stock",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"stock-filter\" class=\"form-control\" type=\"text\" placeholder=\"Stock\" filter-query=\"$document .list-view\" filter-query-key=\"stock\" />",
-                "tableTemplate": "{{object.stock}}",
+                "tableTemplate": "$object.stock",
                 "attributes": [
                     {
                         "name": "class",
@@ -254,7 +254,7 @@ export default {
                 "label": "Price",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"price-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter price\" filter-query=\"$document .list-view\" filter-query-key=\"price\" />",
-                "tableTemplate": "{{object.price}}",
+                "tableTemplate": "$object.price",
                 "attributes": [
                     {
                         "name": "class",
@@ -286,7 +286,7 @@ export default {
                 "label": "Discount",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"discount-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter discount\" filter-query=\"$document .list-view\" filter-query-key=\"discount\" />",
-                "tableTemplate": "{{object.discount}}",
+                "tableTemplate": "$object.discount",
                 "attributes": [
                     {
                         "name": "class",
@@ -318,7 +318,7 @@ export default {
                 "label": "Orders",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"orders-filter\" class=\"form-control\" type=\"text\" placeholder=\"Orders\" filter-query=\"$document .list-view\" filter-query-key=\"orders\" />",
-                "tableTemplate": "{{object.orders}}",
+                "tableTemplate": "$object.orders",
                 "attributes": [
                     {
                         "name": "class",
@@ -350,7 +350,7 @@ export default {
                 "label": "Meta Title",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"meta_title-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter meta title\" filter-query=\"$document .list-view\" filter-query-key=\"meta.title\" />",
-                "tableTemplate": "{{object.meta.title}}",
+                "tableTemplate": "$object.meta.title",
                 "attributes": [
                     {
                         "name": "class",
@@ -378,7 +378,7 @@ export default {
                 "label": "Meta Keywords",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"meta_keywords-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter meta keywords\" filter-query=\"$document .list-view\" filter-query-key=\"meta.keywords\" />",
-                "tableTemplate": "{{object.meta.keywords}}",
+                "tableTemplate": "$object.meta.keywords",
                 "attributes": [
                     {
                         "name": "class",
@@ -406,7 +406,7 @@ export default {
                 "label": "Meta Description",
                 "tagName": "textarea",
                 "filterTemplate": "<input id=\"meta_description-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter meta description\" filter-query=\"$document .list-view\" filter-query-key=\"meta.description\" />",
-                "tableTemplate": "{{object.meta.description}}",
+                "tableTemplate": "$object.meta.description",
                 "attributes": [
                     {
                         "name": "class",
@@ -438,7 +438,7 @@ export default {
                 "label": "Publish Status",
                 "tagName": "select",
                 "filterTemplate": "\n\t\t\t\t\t<select id=\"publish_status-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"publish.status\">\n\t\t\t\t\t\t<option value=\"\">Select Status</option>\n\t\t\t\t\t\t<option value=\"Published\">Published</option>\n\t\t\t\t\t\t<option value=\"Scheduled\">Scheduled</option>\n\t\t\t\t\t\t<option value=\"Draft\">Draft</option>\n\t\t\t\t\t</select>\n\t\t\t\t",
-                "tableTemplate": "{{object.publish.status}}",
+                "tableTemplate": "$object.publish.status",
                 "attributes": [
                     {
                         "name": "class",
@@ -490,7 +490,7 @@ export default {
                 "label": "Visibility",
                 "tagName": "select",
                 "filterTemplate": "\n\t\t\t\t\t<select id=\"visibility-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"publish.visibility\">\n\t\t\t\t\t\t<option value=\"\">Select Visibility</option>\n\t\t\t\t\t\t<option value=\"Public\">Public</option>\n\t\t\t\t\t\t<option value=\"Hidden\">Hidden</option>\n\t\t\t\t\t</select>\n\t\t\t\t",
-                "tableTemplate": "{{object.publish.visibility}}",
+                "tableTemplate": "$object.publish.visibility",
                 "attributes": [
                     {
                         "name": "class",
@@ -532,7 +532,7 @@ export default {
                 "label": "Publish On",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"publish_date-filter\" class=\"form-control\" type=\"dat\" filter-query=\"$document .list-view\" filter-query-key=\"publish.on\" />",
-                "tableTemplate": "{{object.publish.on}}",
+                "tableTemplate": "$object.publish.on",
                 "attributes": [
                     {
                         "name": "class",
@@ -572,7 +572,7 @@ export default {
                 "label": "Published By",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"publish_by-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter publisher id or name\" filter-query=\"$document .list-view\" filter-query-key=\"publish.by\" />",
-                "tableTemplate": "{{object.publish.by}}",
+                "tableTemplate": "$object.publish.by",
                 "attributes": [
                     {
                         "name": "class",
@@ -600,7 +600,7 @@ export default {
                 "label": "Category",
                 "tagName": "select",
                 "filterTemplate": "\n\t\t\t\t\t<select id=\"category-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"category\">\n\t\t\t\t\t\t<option value=\"\">Select Category</option>\n\t\t\t\t\t\t<option value=\"Appliances\">Appliances</option>\n\t\t\t\t\t\t<option value=\"Automotive Accessories\">Automotive Accessories</option>\n\t\t\t\t\t\t<option value=\"Electronics\">Electronics</option>\n\t\t\t\t\t\t<option value=\"Fashion\">Fashion</option>\n\t\t\t\t\t\t<option value=\"Furniture\">Furniture</option>\n\t\t\t\t\t\t<option value=\"Grocery\">Grocery</option>\n\t\t\t\t\t\t<option value=\"Kids\">Kids</option>\n\t\t\t\t\t\t<option value=\"Watches\">Watches</option>\n\t\t\t\t\t</select>\n\t\t\t\t",
-                "tableTemplate": "{{object.category}}",
+                "tableTemplate": "$object.category",
                 "attributes": [
                     {
                         "name": "class",
@@ -706,7 +706,7 @@ export default {
                 "label": "Short Description",
                 "tagName": "textarea",
                 "filterTemplate": "<input id=\"short_description-filter\" class=\"form-control\" type=\"text\" placeholder=\"Short description\" filter-query=\"$document .list-view\" filter-query-key=\"short_description\" />",
-                "tableTemplate": "{{object.short_description}}",
+                "tableTemplate": "$object.short_description",
                 "attributes": [
                     {
                         "name": "class",
@@ -733,8 +733,8 @@ export default {
             {
                 "label": "Status",
                 "tagName": "select",
-                "filterTemplate": "\n\t\t\t\t\t<select id=\"status-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"status\">\n\t\t\t\t\t\t<option value=\"\">Select Status</option>\n\t\t\t\t\t\t<option template value=\"{{object.key}}\">{{object.label}}</option>\n\t\t\t\t\t</select>\n\t\t\t\t\t<div array=\"items\" object=\"statuses\" render-query=\"$previous\"></div>\n\t\t\t\t",
-                "tableTemplate": "{{object.status}}",
+                "filterTemplate": "\n\t\t\t\t\t<select id=\"status-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"status\">\n\t\t\t\t\t\t<option value=\"\">Select Status</option>\n\t\t\t\t\t\t<option template value=\"$object.key\">$object.label</option>\n\t\t\t\t\t</select>\n\t\t\t\t\t<div array=\"items\" object=\"statuses\" render-query=\"$previous\"></div>\n\t\t\t\t",
+                "tableTemplate": "$object.status",
                 "attributes": [
                     {
                         "name": "class",
@@ -769,10 +769,10 @@ export default {
                             },
                             {
                                 "name": "value",
-                                "value": "{{object.key}}"
+                                "value": "$object.key"
                             }
                         ],
-                        "innerText": "{{object.label}}"
+                        "innerText": "$object.label"
                     }
                 ]
             },
@@ -780,7 +780,7 @@ export default {
                 "label": "Tags",
                 "tagName": "select",
                 "filterTemplate": "\n\t\t\t\t\t<select id=\"tags-filter\" class=\"form-select\" multiple filter-query=\"$document .list-view\" filter-query-key=\"tags\">\n\t\t\t\t\t\t<option value=\"\">Select Tags</option>\n\t\t\t\t\t\t<option value=\"new\">New</option>\n\t\t\t\t\t\t<option value=\"sale\">Sale</option>\n\t\t\t\t\t\t<option value=\"featured\">Featured</option>\n\t\t\t\t\t\t<option value=\"clearance\">Clearance</option>\n\t\t\t\t\t</select>\n\t\t\t\t",
-                "tableTemplate": "\n\t\t\t\t\t<span array=\"items\" object=\"{{object._id}}\" key=\"tags\" render-query=\"[template]\">\n\t\t\t\t\t\t<span template class=\"badge bg-primary-subtle text-primary me-1\">\n\t\t\t\t\t\t\t{{tags}}\n\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\t\t\t\t",
+                "tableTemplate": "\n\t\t\t\t\t<span array=\"items\" object=\"$object._id\" key=\"tags\" render-query=\"[template]\">\n\t\t\t\t\t\t<span template class=\"badge bg-primary-subtle text-primary me-1\">\n\t\t\t\t\t\t\t$tags\n\t\t\t\t\t\t</span>\n\t\t\t\t\t</span>\n\t\t\t\t",
                 "attributes": [
                     {
                         "name": "class",
@@ -846,7 +846,7 @@ export default {
                 "label": "Type",
                 "tagName": "select",
                 "filterTemplate": "<select id=\"type-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"type\"><option value=\"\">Select Type</option><option value=\"product\">Product</option><option value=\"service\">Service</option><option value=\"digital\">Digital</option></select>",
-                "tableTemplate": "{{object.type}}",
+                "tableTemplate": "$object.type",
                 "attributes": [
                     {
                         "name": "class",

@@ -3,8 +3,8 @@
 		class="card app-card"
 		role="row"
 		aria-selected="false"
-		array="{{object.$array[0]}}"
-		object="{{object._id}}"
+		array="$getObjectValue($object, '$array.0')"
+		object="$object._id"
 		read="false">
 		<div class="card-body app-card-body">
 			<div class="app-heading">
@@ -19,21 +19,21 @@
 							aria-controls="offcanvas-app"
 							aria-open
 							aria-haspopup="dialog"
-							aria-expanded="false"><span hidden state-to="offcanvas-app-form" state.array="endpoints" state.object="{{object._id}}"></span>{{object.name}}</a>
+							aria-expanded="false"><span hidden state-to="offcanvas-app-form" state.array="endpoints" state.object="$object._id"></span>$object.name</a>
 					</h5>
 				</div>
 				<div class="app-badges">
-					<span class="badge app-badge" key="method" data-value="{{object.method}}">{{object.method}}</span>
+					<span class="badge app-badge" key="method" data-value="$object.method">$object.method</span>
 					<span
 						class="badge app-badge"
 						role="status"
 						aria-label="Enabled status"
 						key="enabled"
-						data-value="{{object.enabled}}"
-						onload.value="$(`{{object.enabled}}` === 'true' ? 'Enabled' : 'Disabled')"></span>
+						data-value="$object.enabled"
+						onload.value="$(`$object.enabled` === 'true' ? 'Enabled' : 'Disabled')"></span>
 				</div>
 			</div>
-			<p class="app-description">{{object.description}}</p>
+			<p class="app-description">$object.description</p>
 		</div>
 	</article>
 </template>

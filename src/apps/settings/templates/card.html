@@ -3,8 +3,8 @@
 		class="card app-card"
 		role="row"
 		aria-selected="false"
-		array="{{object.$array[0]}}"
-		object="{{object._id}}"
+		array="$getObjectValue($object, '$array.0')"
+		object="$object._id"
 		read="false">
 		<div class="card-body app-card-body">
 			<div class="app-heading">
@@ -15,16 +15,16 @@
 						</span>
 						<img
 							class="app-custom-image"
-							src="{{object.avatar[0].src}}"
+							src="$getObjectValue($object, 'avatar.0.src')"
 							alt=""
 							hidden
 							onload="this.hidden = false"
 							onerror="this.hidden = true" />
 					</span>
-					<h5 class="app-title">{{object.name}}</h5>
+					<h5 class="app-title">$object.name</h5>
 				</div>
 			</div>
-			<p class="app-description">{{object.description}}</p>
+			<p class="app-description">$object.description</p>
 		</div>
 	</article>
 </template>

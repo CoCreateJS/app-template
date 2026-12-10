@@ -57,7 +57,7 @@ Orchestrates the setup of interactive controls and navigation states.</p>
 												
 													<span>NodeList</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -65,14 +65,14 @@ Orchestrates the setup of interactive controls and navigation states.</p>
 If omitted, the script scans the document for controls, toggles, and custom checked controls.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -81,16 +81,16 @@ If omitted, the script scans the document for controls, toggles, and custom chec
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -115,21 +115,21 @@ accessibility state changes (aria-expanded, aria-hidden, aria-selected).</p>
 												
 													<span>NodeList</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Elements to be initialized as ARIA controls.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -138,16 +138,16 @@ accessibility state changes (aria-expanded, aria-hidden, aria-selected).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -167,7 +167,7 @@ accessibility state changes (aria-expanded, aria-hidden, aria-selected).</p>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -179,21 +179,21 @@ accessibility state changes (aria-expanded, aria-hidden, aria-selected).</p>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>The target state (&#39;true&#39; or &#39;false&#39;).</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -202,16 +202,16 @@ accessibility state changes (aria-expanded, aria-hidden, aria-selected).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -227,14 +227,14 @@ single-ID form, tolerate whitespace- or comma-separated references.</p>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -243,16 +243,16 @@ single-ID form, tolerate whitespace- or comma-separated references.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -268,14 +268,14 @@ This keeps controller/controlled-element mutation synchronization finite.</p>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -284,16 +284,16 @@ This keeps controller/controlled-element mutation synchronization finite.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -309,14 +309,14 @@ synchronizes any other controllers that reference the same element.</p>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -325,16 +325,16 @@ synchronizes any other controllers that reference the same element.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -350,14 +350,14 @@ controller to fan that state out to every controller for the same ID.</p>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -366,16 +366,16 @@ controller to fan that state out to every controller for the same ID.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -392,14 +392,14 @@ from a controller to a controlled element.</p>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -408,16 +408,16 @@ from a controller to a controlled element.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -433,14 +433,14 @@ state persistence with state-id and state.aria-hidden.</p>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -449,16 +449,16 @@ state persistence with state-id and state.aria-hidden.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -474,14 +474,14 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -490,16 +490,16 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -514,14 +514,14 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -530,16 +530,16 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -559,21 +559,21 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 												
 													<span>Element</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>The trigger element that controls the target.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -582,16 +582,16 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -611,21 +611,21 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 												
 													<span>KeyboardEvent</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>The keyboard event object.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -634,16 +634,16 @@ Conditions are defined via &#39;aria-close-on&#39; attribute (outside, inside, a
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -668,7 +668,7 @@ the current URL and hash. Assigns aria-current=&quot;page&quot; or &quot;locatio
 												
 													<span>NodeList</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -676,14 +676,14 @@ the current URL and hash. Assigns aria-current=&quot;page&quot; or &quot;locatio
 Defaults to all a[href] if not provided.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -692,16 +692,16 @@ Defaults to all a[href] if not provided.</dd>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -721,21 +721,21 @@ Defaults to all a[href] if not provided.</dd>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>The raw URL path.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -746,7 +746,7 @@ Defaults to all a[href] if not provided.</dd>
 											
 												<code>string</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										The normalized path string.
@@ -755,38 +755,38 @@ Defaults to all a[href] if not provided.</dd>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						<template render="module.doclets" render-as="doclet">
-							<article class="docs-symbol" id="{{doclet.anchor}}">
+							<article class="docs-symbol" id="$doclet.anchor">
 								<div class="docs-symbol-heading">
-									<h2>{{doclet.name}}</h2>
-									<span class="docs-kind">{{doclet.kind}}</span>
+									<h2>$doclet.name</h2>
+									<span class="docs-kind">$doclet.kind</span>
 								</div>
-								<p>{{doclet.description}}</p>
+								<p>$doclet.description</p>
 
 								<h3>Parameters</h3>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -795,16 +795,16 @@ Defaults to all a[href] if not provided.</dd>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						</template>

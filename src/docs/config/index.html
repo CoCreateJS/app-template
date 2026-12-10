@@ -53,21 +53,21 @@ to handle real-time configurations or missing setup questions.</p>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>The prompt question to display.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -78,7 +78,7 @@ to handle real-time configurations or missing setup questions.</p>
 											
 												<code>Promise.&lt;string&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										The user&#39;s input response.
@@ -87,16 +87,16 @@ to handle real-time configurations or missing setup questions.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -112,14 +112,14 @@ Injected statically by environment wrappers (Browser or Node/Deno Server adapter
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -128,16 +128,16 @@ Injected statically by environment wrappers (Browser or Node/Deno Server adapter
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -158,21 +158,21 @@ Called during boot by environment-specific wrapper scripts (e.g. browser.js, ser
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Runtime adapter implementation object</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -181,16 +181,16 @@ Called during boot by environment-specific wrapper scripts (e.g. browser.js, ser
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -212,21 +212,21 @@ LocalStorage (browser), or process environment variables (server).</p>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Configuration key name</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -237,7 +237,7 @@ LocalStorage (browser), or process environment variables (server).</p>
 											
 												<code>*</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Configuration value, or null if not resolved
@@ -246,16 +246,16 @@ LocalStorage (browser), or process environment variables (server).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -275,7 +275,7 @@ LocalStorage (browser), or process environment variables (server).</p>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -287,21 +287,21 @@ LocalStorage (browser), or process environment variables (server).</p>
 												
 													<span>*</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Value to store</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -312,7 +312,7 @@ LocalStorage (browser), or process environment variables (server).</p>
 											
 												<code>Object</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										API context for method chaining
@@ -321,16 +321,16 @@ LocalStorage (browser), or process environment variables (server).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -350,21 +350,21 @@ LocalStorage (browser), or process environment variables (server).</p>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Configuration key name</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -375,7 +375,7 @@ LocalStorage (browser), or process environment variables (server).</p>
 											
 												<code>Object</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										API context for method chaining
@@ -384,16 +384,16 @@ LocalStorage (browser), or process environment variables (server).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -413,21 +413,21 @@ LocalStorage (browser), or process environment variables (server).</p>
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Configuration key name</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -438,7 +438,7 @@ LocalStorage (browser), or process environment variables (server).</p>
 											
 												<code>boolean</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										True if key exists and is non-null/non-undefined
@@ -447,16 +447,16 @@ LocalStorage (browser), or process environment variables (server).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -471,14 +471,14 @@ LocalStorage (browser), or process environment variables (server).</p>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -489,7 +489,7 @@ LocalStorage (browser), or process environment variables (server).</p>
 											
 												<code>Object</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										API context for method chaining
@@ -498,16 +498,16 @@ LocalStorage (browser), or process environment variables (server).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -527,21 +527,21 @@ LocalStorage (browser), or process environment variables (server).</p>
 												
 													<span>*</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Value or branch mapping object</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -552,7 +552,7 @@ LocalStorage (browser), or process environment variables (server).</p>
 											
 												<code>Promise.&lt;*&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Resolved target value
@@ -561,16 +561,16 @@ LocalStorage (browser), or process environment variables (server).</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -593,7 +593,7 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -605,7 +605,7 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 												
 													<span>boolean</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -617,7 +617,7 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 												
 													<span>boolean</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -629,21 +629,21 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Configuration file path</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -654,7 +654,7 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 											
 												<code>Promise.&lt;Object&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Resolved configuration object
@@ -663,16 +663,16 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -694,7 +694,7 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 												
 													<span>Array.&lt;string&gt;</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -706,21 +706,21 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Active scope ID of the requesting server/worker/cluster</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -731,7 +731,7 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 											
 												<code>boolean</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										True if scope matches
@@ -740,16 +740,16 @@ Orchestrates user CLI prompts, choices, configuration file imports, and env vari
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -772,7 +772,7 @@ array, and ordinary paths replace the existing value.</p>
 												
 													<span>Array.&lt;Object&gt;</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -784,21 +784,21 @@ array, and ordinary paths replace the existing value.</p>
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Runtime target scope ({ cluster, server, worker })</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -809,7 +809,7 @@ array, and ordinary paths replace the existing value.</p>
 											
 												<code>Object</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Consolidated operational configuration state
@@ -818,16 +818,16 @@ array, and ordinary paths replace the existing value.</p>
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -848,7 +848,7 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -860,21 +860,21 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Initialized CoCreate CRUD interface</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -885,7 +885,7 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 											
 												<code>Promise.&lt;Object&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Consolidated runtime configuration state
@@ -894,16 +894,16 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -918,14 +918,14 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -936,7 +936,7 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 											
 												<code>Promise.&lt;(string|null)&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										The branch name, or null on error.
@@ -945,16 +945,16 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -974,21 +974,21 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Question to print on stdout.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -999,7 +999,7 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 											
 												<code>Promise.&lt;string&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										User input response.
@@ -1008,16 +1008,16 @@ matching the target runtime scope (`cluster`, `server`, `worker`) and merges the
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -1038,21 +1038,21 @@ tree issues by parsing configuration files dynamically under a sandboxed functio
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Absolute path to the config file on disk.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -1063,7 +1063,7 @@ tree issues by parsing configuration files dynamically under a sandboxed functio
 											
 												<code>Promise.&lt;Object&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										The parsed configuration object.
@@ -1072,16 +1072,16 @@ tree issues by parsing configuration files dynamically under a sandboxed functio
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -1101,7 +1101,7 @@ tree issues by parsing configuration files dynamically under a sandboxed functio
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -1113,21 +1113,21 @@ tree issues by parsing configuration files dynamically under a sandboxed functio
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>The JSON payload to persist.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -1136,38 +1136,38 @@ tree issues by parsing configuration files dynamically under a sandboxed functio
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						<template render="module.doclets" render-as="doclet">
-							<article class="docs-symbol" id="{{doclet.anchor}}">
+							<article class="docs-symbol" id="$doclet.anchor">
 								<div class="docs-symbol-heading">
-									<h2>{{doclet.name}}</h2>
-									<span class="docs-kind">{{doclet.kind}}</span>
+									<h2>$doclet.name</h2>
+									<span class="docs-kind">$doclet.kind</span>
 								</div>
-								<p>{{doclet.description}}</p>
+								<p>$doclet.description</p>
 
 								<h3>Parameters</h3>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -1176,16 +1176,16 @@ tree issues by parsing configuration files dynamically under a sandboxed functio
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						</template>

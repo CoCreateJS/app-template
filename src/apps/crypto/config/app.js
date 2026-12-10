@@ -41,7 +41,7 @@ export default {
                 "label": "Asset Name",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"crypto-asset-name-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter asset name\" filter-query=\"$document .list-view\" filter-query-key=\"name\" />",
-                "tableTemplate": "\n\t\t\t\t\t<a role=\"button\" tabindex=\"0\" state-to=\"offcanvas-app-view\" state.array=\"crypto\" state.object=\"{{object._id}}\" state.src=\"/apps/crypto/details.html\" aria-controls=\"offcanvas-app\" aria-expanded=\"false\" aria-open>\n\t\t\t\t\t\t<div  state-to=\"offcanvas-app-form\" state.array=\"crypto\" state.object=\"{{object._id}}\"></div>\n\t\t\t\t\t\t<span>{{object.name}}</span>\n\t\t\t\t\t</a>\n\t\t\t\t",
+                "tableTemplate": "\n\t\t\t\t\t<a role=\"button\" tabindex=\"0\" state-to=\"offcanvas-app-view\" state.array=\"crypto\" state.object=\"$object._id\" state.src=\"/apps/crypto/details.html\" aria-controls=\"offcanvas-app\" aria-expanded=\"false\" aria-open>\n\t\t\t\t\t\t<div  state-to=\"offcanvas-app-form\" state.array=\"crypto\" state.object=\"$object._id\"></div>\n\t\t\t\t\t\t<span>$object.name</span>\n\t\t\t\t\t</a>\n\t\t\t\t",
                 "attributes": [
                     {
                         "name": "class",
@@ -73,7 +73,7 @@ export default {
                 "label": "Symbol",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"crypto-symbol-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter symbol\" filter-query=\"$document .list-view\" filter-query-key=\"symbol\" />",
-                "tableTemplate": "{{object.symbol}}",
+                "tableTemplate": "$object.symbol",
                 "attributes": [
                     {
                         "name": "class",
@@ -105,7 +105,7 @@ export default {
                 "label": "Amount",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"crypto-amount-filter\" class=\"form-control\" type=\"number\" placeholder=\"Enter amount\" filter-query=\"$document .list-view\" filter-query-key=\"amount\" />",
-                "tableTemplate": "{{object.amount}}",
+                "tableTemplate": "$object.amount",
                 "attributes": [
                     {
                         "name": "class",
@@ -137,7 +137,7 @@ export default {
                 "label": "Wallet",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"crypto-wallet-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter wallet address\" filter-query=\"$document .list-view\" filter-query-key=\"wallet\" />",
-                "tableTemplate": "{{object.wallet}}",
+                "tableTemplate": "$object.wallet",
                 "attributes": [
                     {
                         "name": "class",
@@ -168,8 +168,8 @@ export default {
             {
                 "label": "Status",
                 "tagName": "select",
-                "filterTemplate": "\n\t\t\t\t\t<select id=\"status-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"status\">\n\t\t\t\t\t\t<option value=\"\">Select Status</option>\n\t\t\t\t\t\t<option template value=\"{{object.key}}\">{{object.label}}</option>\n\t\t\t\t\t</select>\n\t\t\t\t\t<div array=\"crypto\" object=\"statuses\" render-query=\"$previous\"></div>\n\t\t\t\t",
-                "tableTemplate": "{{object.status}}",
+                "filterTemplate": "\n\t\t\t\t\t<select id=\"status-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"status\">\n\t\t\t\t\t\t<option value=\"\">Select Status</option>\n\t\t\t\t\t\t<option template value=\"$object.key\">$object.label</option>\n\t\t\t\t\t</select>\n\t\t\t\t\t<div array=\"crypto\" object=\"statuses\" render-query=\"$previous\"></div>\n\t\t\t\t",
+                "tableTemplate": "$object.status",
                 "attributes": [
                     {
                         "name": "class",
@@ -214,7 +214,7 @@ export default {
             {
                 "label": "Type",
                 "tagName": "select",
-                "tableTemplate": "<span render=\"object.type\" render-as=\"type\" template class=\"badge bg-primary-subtle text-primary me-1\">\n  {{type}}\n</span>",
+                "tableTemplate": "<span render=\"object.type\" render-as=\"type\" template class=\"badge bg-primary-subtle text-primary me-1\">\n  $type\n</span>",
                 "attributes": [
                     {
                         "name": "class",
@@ -266,7 +266,7 @@ export default {
                 "label": "Tags",
                 "tagName": "select",
                 "filterTemplate": "\n\t\t\t\t\t<select id=\"tags-filter\" class=\"form-select\" multiple filter-query=\"$document .list-view\" filter-query-key=\"tags\">\n\t\t\t\t\t\t<option value=\"bitcoin\">Bitcoin</option>\n\t\t\t\t\t\t<option value=\"ethereum\">Ethereum</option>\n\t\t\t\t\t\t<option value=\"altcoin\">Altcoin</option>\n\t\t\t\t\t</select>\n\t\t\t\t",
-                "tableTemplate": "<span render=\"object.tags\" render-as=\"tags\" template class=\"badge bg-primary-subtle text-primary me-1\">\n  {{tags}}\n</span>",
+                "tableTemplate": "<span render=\"object.tags\" render-as=\"tags\" template class=\"badge bg-primary-subtle text-primary me-1\">\n  $tags\n</span>",
                 "attributes": [
                     {
                         "name": "class",

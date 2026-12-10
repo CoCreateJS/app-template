@@ -39,9 +39,9 @@
 						class="avatar-group-item"
 						data-bs-trigger="hover"
 						data-bs-placement="top"
-						aria-label="{{members}}"
-						data-bs-original-title="{{members}}"
-						click.object="{{members}}"
+						aria-label="$members"
+						data-bs-original-title="$members"
+						click.object="$members"
 						click-query="$closest .card-body .member-view">
 						<div
 							class="avatar-xs rounded-circle position-relative overflow-hidden">
@@ -49,12 +49,12 @@
 								class="avatar-title bg-secondary-subtle text-secondary material-shadow">
 								<span
 									array="contacts"
-									object="{{members}}"
+									object="$members"
 									key="first_name"
 									class="overflow-hidden max-width:1.3ch letter-spacing:1em height:1rem"></span>
 								<span
 									array="contacts"
-									object="{{members}}"
+									object="$members"
 									key="last_name"
 									class="overflow-hidden max-width:1.3ch letter-spacing:1em height:1rem"></span>
 								<img
@@ -62,7 +62,7 @@
 									alt=""
 									class="position-absolute object-fit-cover"
 									array="contacts"
-									object="{{members}}"
+									object="$members"
 									key="avatar[0].src"
 									width="100%"
 									height="100%"
@@ -110,17 +110,17 @@
 									class="avatar-title bg-secondary-subtle text-secondary material-shadow">
 									<span
 										class="overflow-hidden max-width:1.3ch letter-spacing:1em height:1rem"
-										>{{object.first_name}}</span
+										>$object.first_name</span
 									>
 									<span
 										class="overflow-hidden max-width:1.3ch letter-spacing:1em height:1rem"
-										>{{object.last_name}}</span
+										>$object.last_name</span
 									>
 									<img
 										class="position-absolute object-fit-cover"
 										src="/assets/images/transparent.png"
 										array="contacts"
-										object="{{object._id}}"
+										object="$object._id"
 										key="avatar[0].src"
 										alt="Member Avatar"
 										width="100%"
@@ -130,11 +130,11 @@
 							<div class="flex-grow-1">
 								<span
 									class="d-none d-sm-inline-block ms-1 fw-medium user-name-text">
-									<span>{{object.name}}</span>
+									<span>$object.name</span>
 								</span>
 								<span
 									class="d-none d-sm-block ms-1 fs-12 user-name-sub-text"
-									>{{object.title}}</span
+									>$object.title</span
 								>
 							</div>
 							<div class="flex-shrink-0">
@@ -142,7 +142,7 @@
 									type="button"
 									class="btn btn-light btn-sm"
 									key="members.$push"
-									value="{{object._id}}"
+									value="$object._id"
 									click.save
 									click-query="next">
 									Add
@@ -150,7 +150,7 @@
 								<input
 									type="hidden"
 									key="members.$push"
-									value="{{object._id}}" />
+									value="$object._id" />
 							</div>
 						</div>
 						<!-- avatar end -->

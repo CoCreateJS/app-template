@@ -28,7 +28,7 @@ export default {
                 "label": "NFT Name",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"nft-name-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter NFT name\" filter-query=\"$document .list-view\" filter-query-key=\"name\" />",
-                "tableTemplate": "\n          <a role=\"button\" tabindex=\"0\" state-to=\"offcanvas-app-view\" state.src=\"/apps/nft/details.html\" aria-controls=\"offcanvas-app\" aria-expanded=\"false\" aria-open>\n              <div state-to=\"offcanvas-app-form\" state.array=\"nft\" state.object=\"{{object._id}}\"></div>\n              <span>{{object.name}}</span>\n          </a>\n        ",
+                "tableTemplate": "\n          <a role=\"button\" tabindex=\"0\" state-to=\"offcanvas-app-view\" state.src=\"/apps/nft/details.html\" aria-controls=\"offcanvas-app\" aria-expanded=\"false\" aria-open>\n              <div state-to=\"offcanvas-app-form\" state.array=\"nft\" state.object=\"$object._id\"></div>\n              <span>$object.name</span>\n          </a>\n        ",
                 "attributes": [
                     {
                         "name": "class",
@@ -60,7 +60,7 @@ export default {
                 "label": "Token ID",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"nft-token-id-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter token ID\" filter-query=\"$document .list-view\" filter-query-key=\"token_id\" />",
-                "tableTemplate": "{{object.token_id}}",
+                "tableTemplate": "$object.token_id",
                 "attributes": [
                     {
                         "name": "class",
@@ -92,7 +92,7 @@ export default {
                 "label": "Owner",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"nft-owner-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter owner\" filter-query=\"$document .list-view\" filter-query-key=\"owner\" />",
-                "tableTemplate": "{{object.owner}}",
+                "tableTemplate": "$object.owner",
                 "attributes": [
                     {
                         "name": "class",
@@ -123,8 +123,8 @@ export default {
             {
                 "label": "Status",
                 "tagName": "select",
-                "filterTemplate": "\n          <select id=\"status-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"status\">\n            <option value=\"\">Select Status</option>\n            <option template value=\"{{object.key}}\">{{object.label}}</option>\n          </select>\n          <div array=\"nft\" object=\"statuses\" render-query=\"$previous\"></div>\n        ",
-                "tableTemplate": "{{object.status}}",
+                "filterTemplate": "\n          <select id=\"status-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"status\">\n            <option value=\"\">Select Status</option>\n            <option template value=\"$object.key\">$object.label</option>\n          </select>\n          <div array=\"nft\" object=\"statuses\" render-query=\"$previous\"></div>\n        ",
+                "tableTemplate": "$object.status",
                 "attributes": [
                     {
                         "name": "class",
@@ -203,8 +203,8 @@ export default {
             {
                 "label": "Type",
                 "tagName": "select",
-                "filterTemplate": "<select id=\"type-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"type\"><option value=\"\">Select Type</option><option template value=\"{{option}}\">{{option}}</option></select>",
-                "tableTemplate": "<span render=\"object.type\" render-as=\"type\" template class=\"badge bg-primary-subtle text-primary me-1\">\n       {{type}}\n     </span>",
+                "filterTemplate": "<select id=\"type-filter\" class=\"form-select\" filter-query=\"$document .list-view\" filter-query-key=\"type\"><option value=\"\">Select Type</option><option template value=\"$option\">$option</option></select>",
+                "tableTemplate": "<span render=\"object.type\" render-as=\"type\" template class=\"badge bg-primary-subtle text-primary me-1\">\n       $type\n     </span>",
                 "attributes": [
                     {
                         "name": "class",
@@ -280,7 +280,7 @@ export default {
                 "label": "Tags",
                 "tagName": "select",
                 "filterTemplate": "\n          <select id=\"tags-filter\" class=\"form-select\" multiple filter-query=\"$document .list-view\" filter-query-key=\"tags\">\n            <option value=\"art\">Art</option>\n            <option value=\"collectible\">Collectible</option>\n            <option value=\"music\">Music</option>\n            <option value=\"digital\">Digital</option>\n          </select>\n        ",
-                "tableTemplate": "\n          <span array=\"nft\" object=\"{{object._id}}\" key=\"tags\" render-query=\"[template]\">\n            <span template class=\"badge bg-primary-subtle text-primary me-1\">\n              {{tags}}\n            </span>\n          </span>\n        ",
+                "tableTemplate": "\n          <span array=\"nft\" object=\"$object._id\" key=\"tags\" render-query=\"[template]\">\n            <span template class=\"badge bg-primary-subtle text-primary me-1\">\n              $tags\n            </span>\n          </span>\n        ",
                 "attributes": [
                     {
                         "name": "class",
@@ -364,7 +364,7 @@ export default {
                 "label": "Image URL",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"nft-image-url-filter\" class=\"form-control\" type=\"url\" placeholder=\"Enter image URL\" filter-query=\"$document .list-view\" filter-query-key=\"imageUrl\" />",
-                "tableTemplate": "<img src=\"{{object.imageUrl}}\" alt=\"NFT Image\" style=\"max-width: 50px; max-height: 50px;\" />",
+                "tableTemplate": "<img src=\"$object.imageUrl\" alt=\"NFT Image\" style=\"max-width: 50px; max-height: 50px;\" />",
                 "attributes": [
                     {
                         "name": "class",
@@ -392,7 +392,7 @@ export default {
                 "label": "Description",
                 "tagName": "textarea",
                 "filterTemplate": "<textarea id=\"nft-description-filter\" class=\"form-control\" placeholder=\"Enter description\" filter-query=\"$document .list-view\" filter-query-key=\"description\"></textarea>",
-                "tableTemplate": "<span title=\"{{object.description}}\">{{object.description | truncate:50}}</span>",
+                "tableTemplate": "<span title=\"$object.description\">$object.description.substring(0, 50)</span>",
                 "attributes": [
                     {
                         "name": "class",
@@ -424,7 +424,7 @@ export default {
                 "label": "Collection",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"nft-collection-filter\" class=\"form-control\" type=\"text\" placeholder=\"Enter collection name\" filter-query=\"$document .list-view\" filter-query-key=\"collection\" />",
-                "tableTemplate": "{{object.collection}}",
+                "tableTemplate": "$object.collection",
                 "attributes": [
                     {
                         "name": "class",
@@ -452,7 +452,7 @@ export default {
                 "label": "Mint Date",
                 "tagName": "input",
                 "filterTemplate": "<input id=\"nft-mint-date-filter\" class=\"form-control\" type=\"dat\" placeholder=\"Select mint date\" filter-query=\"$document .list-view\" filter-query-key=\"mintDate\" />",
-                "tableTemplate": "{{object.mintDate | date:'yyyy-MM-dd'}}",
+                "tableTemplate": "$Date($object.mintDate).toISOString()",
                 "attributes": [
                     {
                         "name": "class",

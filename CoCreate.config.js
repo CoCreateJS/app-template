@@ -15,12 +15,12 @@ export default {
             languages: ["en", "es", "fr", "pt", "nl", "ht", "gn"],
             exclude: ["/admin/", "/apps/", "/config/"],
             object: {
-                name: "{{name}}",
-                src: "{{source}}",
+                name: "$name",
+                src: "$source",
                 host: ["*"],
                 directory: "/",
-                path: "{{path}}",
-                pathname: "{{pathname}}",
+                path: "$path",
+                pathname: "$pathname",
                 "content-type": "{{content-type}}",
                 headers: { "cache-control": "public, max-age=31536000" }
             }
@@ -31,12 +31,12 @@ export default {
             languages: ["en", "es", "fr", "pt", "nl", "ht", "gn"],
             include: ["/admin/", "/apps/"],
             object: {
-                name: "{{name}}",
-                src: "{{source}}",
+                name: "$name",
+                src: "$source",
                 host: ["*"],
                 directory: "/",
-                path: "{{path}}",
-                pathname: "{{pathname}}",
+                path: "$path",
+                pathname: "$pathname",
                 "content-type": "{{content-type}}",
                 headers: { "cache-control": "private, max-age=31536000" }
             }
@@ -84,7 +84,7 @@ export default {
             { template: "index.html", output: "index.html" },
             {
                 template: "page.html",
-                output: "{{module.slug}}/index.html",
+                output: "$module.slug/index.html",
                 each: "modules",
                 as: "module"
             }

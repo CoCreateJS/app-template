@@ -115,33 +115,33 @@
 					object
 					filter-limit="20"
 					render-query="tr[template]">
-					<tr template role="row" array="{{object.$array[0]}}" object="{{object._id}}">
+					<tr template role="row" array="$getObjectValue($object, '$array.0')" object="$object._id">
 						<td class="table-selection-column">
 							<form hidden>
-								<input type="hidden" key="deleted.by" value="$userId" array="{{object.$array[0]}}" object="{{object._id}}" read="false" />
-								<input type="date" hidden now key="deleted.on" array="{{object.$array[0]}}" object="{{object._id}}" read="false" />
+								<input type="hidden" key="deleted.by" value="$userId" array="$getObjectValue($object, '$array.0')" object="$object._id" read="false" />
+								<input type="date" hidden now key="deleted.on" array="$getObjectValue($object, '$array.0')" object="$object._id" read="false" />
 							</form>
 							<div class="form-check mb-0">
 								<input
 									class="form-check-input"
 									type="checkbox"
 									name="selected[]"
-									value="{{object._id}}"
-									array="{{object.$array[0]}}"
-									object="{{object._id}}"
-									aria-label="Select row {{object._id}}" />
+									value="$object._id"
+									array="$getObjectValue($object, '$array.0')"
+									object="$object._id"
+									aria-label="Select row $object._id" />
 							</div>
 						</td>
 						<td>
 							<span
 								class="files-record-name"
-								data-file-kind="{{object.content-type}}">
+								data-file-kind="$getObjectValue($object, 'content-type')">
 								<a
 									class="files-folder-link text-reset text-decoration-none"
 									role="button"
 									tabindex="0"
-									state='{"files-folders":{"hidden":false,"array":"files"},"files-list":{"filter-query-key":"content-type.$ne","filter-query-value":"text/directory","filter-sort-key":"name","filter-sort-direction":"asc"},"files-path":{"value":"{{object.pathname}}"}}'
-									>{{object.name}}</a
+									state='{"files-folders":{"hidden":false,"array":"files"},"files-list":{"filter-query-key":"content-type.$ne","filter-query-value":"text/directory","filter-sort-key":"name","filter-sort-direction":"asc"},"files-path":{"value":"$object.pathname"}}'
+									>$object.name</a
 								>
 								<a
 									class="files-file-link text-reset text-decoration-none"
@@ -155,14 +155,14 @@
 										hidden
 										state-to="offcanvas-app-form"
 										state.array="files"
-										state.object="{{object._id}}"></span
-									>{{object.name}}</a
+										state.object="$object._id"></span
+									>$object.name</a
 								>
 							</span>
 						</td>
-						<td>{{object.content-type}}</td>
-						<td><code>{{object.path}}</code></td>
-						<td><code>{{object.pathname}}</code></td>
+						<td>$getObjectValue($object, 'content-type')</td>
+						<td><code>$object.path</code></td>
+						<td><code>$object.pathname</code></td>
 						<td
 							class="table-fill-column"
 							aria-hidden="true"></td>
@@ -182,33 +182,33 @@
 					object
 					filter-limit="20"
 					render-query="tr[template]">
-					<tr template role="row" array="{{object.$array[0]}}" object="{{object._id}}">
+					<tr template role="row" array="$getObjectValue($object, '$array.0')" object="$object._id">
 						<td class="table-selection-column">
 							<form hidden>
-								<input type="hidden" key="deleted.by" value="$userId" array="{{object.$array[0]}}" object="{{object._id}}" read="false" />
-								<input type="date" hidden now key="deleted.on" array="{{object.$array[0]}}" object="{{object._id}}" read="false" />
+								<input type="hidden" key="deleted.by" value="$userId" array="$getObjectValue($object, '$array.0')" object="$object._id" read="false" />
+								<input type="date" hidden now key="deleted.on" array="$getObjectValue($object, '$array.0')" object="$object._id" read="false" />
 							</form>
 							<div class="form-check mb-0">
 								<input
 									class="form-check-input"
 									type="checkbox"
 									name="selected[]"
-									value="{{object._id}}"
-									array="{{object.$array[0]}}"
-									object="{{object._id}}"
-									aria-label="Select row {{object._id}}" />
+									value="$object._id"
+									array="$getObjectValue($object, '$array.0')"
+									object="$object._id"
+									aria-label="Select row $object._id" />
 							</div>
 						</td>
 						<td>
 							<span
 								class="files-record-name"
-								data-file-kind="{{object.content-type}}">
+								data-file-kind="$getObjectValue($object, 'content-type')">
 								<a
 									class="files-folder-link text-reset text-decoration-none"
 									role="button"
 									tabindex="0"
-									state='{"files-folders":{"hidden":false,"array":"files"},"files-list":{"filter-query-key":"content-type.$ne","filter-query-value":"text/directory","filter-sort-key":"name","filter-sort-direction":"asc"},"files-path":{"value":"{{object.pathname}}"}}'
-									>{{object.name}}</a
+									state='{"files-folders":{"hidden":false,"array":"files"},"files-list":{"filter-query-key":"content-type.$ne","filter-query-value":"text/directory","filter-sort-key":"name","filter-sort-direction":"asc"},"files-path":{"value":"$object.pathname"}}'
+									>$object.name</a
 								>
 								<a
 									class="files-file-link text-reset text-decoration-none"
@@ -222,14 +222,14 @@
 										hidden
 										state-to="offcanvas-app-form"
 										state.array="files"
-										state.object="{{object._id}}"></span
-									>{{object.name}}</a
+										state.object="$object._id"></span
+									>$object.name</a
 								>
 							</span>
 						</td>
-						<td>{{object.content-type}}</td>
-						<td><code>{{object.path}}</code></td>
-						<td><code>{{object.pathname}}</code></td>
+						<td>$getObjectValue($object, 'content-type')</td>
+						<td><code>$object.path</code></td>
+						<td><code>$object.pathname</code></td>
 						<td
 							class="table-fill-column"
 							aria-hidden="true"></td>

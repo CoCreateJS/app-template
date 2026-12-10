@@ -36,25 +36,25 @@
 						<p class="docs-eyebrow">module · @cocreate/fullscreen</p>
 						<h1>fullscreen</h1>
 						<template render="module.doclets" render-as="doclet">
-							<article class="docs-symbol" id="{{doclet.anchor}}">
+							<article class="docs-symbol" id="$doclet.anchor">
 								<div class="docs-symbol-heading">
-									<h2>{{doclet.name}}</h2>
-									<span class="docs-kind">{{doclet.kind}}</span>
+									<h2>$doclet.name</h2>
+									<span class="docs-kind">$doclet.kind</span>
 								</div>
-								<p>{{doclet.description}}</p>
+								<p>$doclet.description</p>
 
 								<h3>Parameters</h3>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -63,16 +63,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						</template>

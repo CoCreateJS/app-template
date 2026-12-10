@@ -35,15 +35,15 @@
 					template
 					class="card position-relative flex-grow-1 p-2 builder-asset-card"
 					hover="display:block!important"
-					hover-query="#editassets{{object._id}}">
+					hover-query="#editassets$object._id">
 					<div
-						id="editassets{{object._id}}"
+						id="editassets$object._id"
 						class="d-none builder-edit-action">
 						<a
 							actions="state, openModal"
 							modal-src="https://server.CoCreateJS.com/CoCreate-plugins/tui-image-editor/demo/index.html"
 							state-array="files"
-							state-object="{{object._id}}"
+							state-object="$object._id"
 							state_to="form-fields"
 							modal-width="900px">
 							<i src="/assets/svg/pencil-alt.svg"></i>
@@ -52,37 +52,37 @@
 					<a
 						actions="attributes"
 						attribute="src"
-						value="{{object.path}}">
+						value="$object.path">
 						<!-- image -->
 						<div
 							cloneable="true"
-							cloneable-html="<img src='{{object.path}}'>"
+							cloneable-html="<img src='$object.path'>"
 							class="p-2 d-none"
-							image-type="{{object.content-type}}">
+							image-type="$getObjectValue($object, 'content-type')">
 							<img
 								width="auto"
 								height="auto"
 								array="files"
-								object="{{object._id}}"
+								object="$object._id"
 								key="path"
 								class="builder-panel-media-preview" />
 						</div>
 						<!-- Video -->
 						<div
 							cloneable="true"
-							cloneable-html="<video><source src='{{object.path}}'></video>"
+							cloneable-html="<video><source src='$object.path'></video>"
 							class="p-2 d-none"
-							video-type="{{object.content-type}}">
+							video-type="$getObjectValue($object, 'content-type')">
 							<video
 								width="auto"
 								height="auto"
 								class="builder-panel-media-preview">
 								<source
 									array="files"
-									object="{{object._id}}"
+									object="$object._id"
 									key="path"
-									src="{{object.path}}"
-									type="{{object.content-type}}" />
+									src="$object.path"
+									type="$getObjectValue($object, 'content-type')" />
 							</video>
 						</div>
 					</a>

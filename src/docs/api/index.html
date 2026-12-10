@@ -47,14 +47,14 @@
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -63,16 +63,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -92,7 +92,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -104,21 +104,21 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Database CRUD service operator.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -129,7 +129,7 @@
 											
 												<code>Promise.&lt;Object&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Exported API interface.
@@ -138,16 +138,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -167,7 +167,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -179,7 +179,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -191,21 +191,21 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Host domain identifier.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -218,7 +218,7 @@
 											
 												<code>undefined</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Proxied target service with auto-injected tenant parameters, or undefined if target is falsy.
@@ -227,16 +227,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -256,7 +256,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -268,7 +268,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -280,7 +280,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -292,7 +292,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -304,7 +304,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -316,7 +316,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -328,7 +328,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -340,7 +340,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -352,7 +352,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -364,7 +364,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -376,21 +376,21 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Target host domain.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -401,7 +401,7 @@
 											
 												<code>Object</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Secure AST execution sandbox object containing firewalled utilities.
@@ -410,16 +410,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -439,7 +439,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -451,7 +451,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -463,7 +463,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -475,7 +475,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -487,7 +487,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -499,7 +499,7 @@
 												
 													<span>*</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -511,7 +511,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -523,7 +523,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -535,7 +535,7 @@
 												
 													<span>number</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -547,7 +547,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -559,7 +559,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -571,7 +571,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -585,21 +585,21 @@
 												
 													<span>null</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Outer sandbox execution context when nested.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -610,7 +610,7 @@
 											
 												<code>Promise.&lt;Object&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										The mutated execution envelope, with response content assigned to `data.data`.
@@ -619,16 +619,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -648,7 +648,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -660,21 +660,21 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Native Node.js HTTP server response stream.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -685,25 +685,25 @@
 											
 												<code>Promise.&lt;void&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								<template render="doclet.returns" render-as="return">
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -723,7 +723,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -735,7 +735,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -747,21 +747,21 @@
 												
 													<span>number</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>Timeout threshold in milliseconds before aborting.</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -772,7 +772,7 @@
 											
 												<code>Promise.&lt;Response&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Native fetch Response instance.
@@ -781,16 +781,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						
@@ -810,7 +810,7 @@
 												
 													<span>Object</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -822,7 +822,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -834,7 +834,7 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
@@ -846,21 +846,21 @@
 												
 													<span>string</span>
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
 										<dd>API provider identifier (e.g., &#39;stripe&#39;, &#39;openai&#39;, &#39;twilio&#39;).</dd>
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -871,7 +871,7 @@
 											
 												<code>Promise.&lt;Object&gt;</code>
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
 										Standardized API configuration object containing key, url, and headers.
@@ -880,38 +880,38 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						<template render="module.doclets" render-as="doclet">
-							<article class="docs-symbol" id="{{doclet.anchor}}">
+							<article class="docs-symbol" id="$doclet.anchor">
 								<div class="docs-symbol-heading">
-									<h2>{{doclet.name}}</h2>
-									<span class="docs-kind">{{doclet.kind}}</span>
+									<h2>$doclet.name</h2>
+									<span class="docs-kind">$doclet.kind</span>
 								</div>
-								<p>{{doclet.description}}</p>
+								<p>$doclet.description</p>
 
 								<h3>Parameters</h3>
 								<dl class="docs-parameters">
 									<template render="doclet.params" render-as="param">
 										<dt>
-											<code>{{param.name}}</code>
+											<code>$param.name</code>
 											<span class="docs-type-list">
 												<template render="param.type.names" render-as="typeName">
-													<span>{{typeName}}</span>
+													<span>$typeName</span>
 												</template>
 											</span>
 										</dt>
-										<dd>{{param.description}}</dd>
+										<dd>$param.description</dd>
 									</template>
 								</dl>
 
@@ -920,16 +920,16 @@
 									<p>
 										<span class="docs-type-list">
 											<template render="return.type.names" render-as="typeName">
-												<code>{{typeName}}</code>
+												<code>$typeName</code>
 											</template>
 										</span>
-										{{return.description}}
+										$return.description
 									</p>
 								</template>
 
 								<h3>Examples</h3>
 								<template render="doclet.examples" render-as="example">
-									<pre><code>{{example}}</code></pre>
+									<pre><code>$example</code></pre>
 								</template>
 							</article>
 						</template>
