@@ -188,7 +188,6 @@
 							aria-label="Cloud provider"
 							aria-hidden="true"
 							aria-close-on="anywhere"
-							form-attributes="false"
 							array=""
 							object
 							filter-query-key="type"
@@ -247,7 +246,6 @@
 					value-type="number" />
 				<div
 					id="first-deployment-api-request"
-					form-attributes="false"
 					array=""
 					object=""
 					render-query="template">
@@ -275,7 +273,6 @@
 								$object.name$(-response)="false" />
 							<div
 								id="first-deployment-profile"
-								form-attributes="false"
 								array="configs"
 								object
 								filter-query-key="provider"
@@ -355,13 +352,11 @@
 							</div>
 							<input
 								type="hidden"
-								form-attributes="false"
 								$object.name$(-key)="region"
 								$object.name$(-response)="false"
 								value="$query($closest form #first-deployment-region-options input:checked).getValue()" />
 							<input
 								type="hidden"
-								form-attributes="false"
 								$object.name$(-key)="type"
 								$object.name$(-response)="false"
 								value="$query($closest form #first-deployment-server-type).getValue()" />
@@ -384,7 +379,6 @@
 								id="first-deployment-startup-script"
 								component
 								hidden
-								form-attributes="false"
 								array="configs"
 								object
 								key="config.startupScript"
@@ -397,7 +391,6 @@
 							<input
 								id="first-deployment-binary-url"
 								type="hidden"
-								form-attributes="false"
 								$object.name$(-key)="binaryUrl"
 								$object.name$(-response)="false"
 								value="$query($closest #provision-workflow #cluster-configuration-form [key='binaryUrl']).getValue()" />
@@ -407,7 +400,6 @@
 								array="servers"
 								object
 								key="host"
-								form-attributes="false"
 								$object.name$(-key)="host"
 								$object.name$(-response)="false"
 								value="$query($closest #provision-workflow #cluster-configuration-form [key='host']).getValue()" />
