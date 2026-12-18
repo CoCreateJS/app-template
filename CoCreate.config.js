@@ -213,12 +213,6 @@ export default {
             path: "../modules/actions",
             repo: "github.com/CoCreateJS/CoCreate-actions.git"
         },
-        filter: {
-            import: "@cocreate/filter",
-            selector: "[filter-query]",
-            path: "../modules/filter",
-            repo: "github.com/CoCreateJS/CoCreate-filter.git"
-        },
         render: {
             import: "@cocreate/render",
             selector: "[render], [render-query], [template], template",
